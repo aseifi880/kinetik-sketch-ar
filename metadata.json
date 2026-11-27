@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Sketch AR",
+  "description": "Hand-gesture AR drawing studio that transforms air-drawn sketches into realistic textured 3D objects with live hand-tracking physics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
